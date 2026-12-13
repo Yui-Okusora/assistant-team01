@@ -1,0 +1,128 @@
+/* PoseXimi centralized design tokens — locked to Pink Rose palette and Be Vietnam Pro font. */
+:root {
+  --font-body: "Be Vietnam Pro", Arial, sans-serif;
+  --font-heading: "Be Vietnam Pro", Arial, sans-serif;
+  --font-brand: "Be Vietnam Pro", Arial, sans-serif;
+  --accent: #8c2044;
+  --accent-strong: #711835;
+  --surface: #fffdfa;
+  --surface-soft: #faeaf0;
+  --page: #fbf7f4;
+  --text-main: #342129;
+  --text-soft: #89787e;
+  --stroke: #eadbdb;
+  --hero-gradient: linear-gradient(
+    115deg,
+    #f9e3e8 0%,
+    #f8eae8 56%,
+    #f4d9df 100%
+  );
+  --login-gradient: linear-gradient(
+    148deg,
+    #b44d72 0%,
+    #923557 49%,
+    #762641 100%
+  );
+  --button-gradient: linear-gradient(110deg, #9a2850, #7d1c3d);
+  --hero-ink: #78213d;
+}
+:root {
+  --bg: var(--page);
+  --white: var(--surface);
+  --ink: var(--text-main);
+  --muted: var(--text-soft);
+  --line: var(--stroke);
+  --purple: var(--accent);
+  --darkpurple: var(--accent-strong);
+  --lav: var(--surface-soft);
+}
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+h1,
+h2,
+h3,
+h4,
+.page-head h1,
+.hero-copy h2 {
+  font-family: var(--font-heading);
+}
+.brand-name,
+.login-brand,
+.workspace-brand {
+  font-family: var(--font-brand);
+}
+/* Centralized component skin overrides prevent editing dozens of hard-coded rules. */
+body,
+.workspace {
+  background: var(--page);
+  color: var(--text-main);
+}
+.login-panel,
+.sidebar,
+.topbar,
+.content-card,
+.pose-card,
+.album-card {
+  background: var(--surface);
+  border-color: var(--stroke);
+}
+.login-showcase {
+  background: var(--login-gradient);
+}
+.hero-banner {
+  background: var(--hero-gradient);
+}
+.hero-copy h2,
+.hero-monogram,
+.login-kicker,
+.eyebrow {
+  color: var(--hero-ink);
+}
+.btn-primary {
+  background: var(--button-gradient);
+  box-shadow: 0 7px 18px color-mix(in srgb, var(--accent) 17%, transparent);
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-strong);
+}
+.btn-soft,
+.nav-item.active,
+.mini-badge,
+.tag-chip,
+.avatar,
+.top-dot {
+  background: var(--surface-soft);
+  color: var(--accent);
+}
+.btn-outline,
+.appearance-trigger {
+  background: var(--surface);
+  border-color: var(--stroke);
+}
+.selection-tile.selected,
+.count-btn.selected,
+.background-tile.selected {
+  background: var(--surface-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.quick-guide-list li,
+.input-photo-card,
+.retake-tip-list li {
+  background: var(--surface);
+  border-color: var(--stroke);
+}
+.hero-monogram {
+  background: var(--surface-soft);
+}
+.pose-camera-pip {
+  border-color: var(--stroke);
+}
+:root[data-palette="rose"] .hero-monogram {
+  color: #8c2044;
+}
